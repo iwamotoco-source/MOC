@@ -1,5 +1,5 @@
 /* MOC service worker: cache-first for same-origin GETs */
-var CACHE = "moc-v3";
+var CACHE = "moc-v4";
 var CORE = [
   "./",
   "./index.html",
